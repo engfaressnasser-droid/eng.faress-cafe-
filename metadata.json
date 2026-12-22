@@ -1,0 +1,8 @@
+{
+  "name": "Eng.Faress Cafe & Store — كافيه ومتجر إنج. فارس",
+  "description": "نظام طلب وإدارة متكامل لكافيه ومتجر Eng.Faress — قائمة تفاعلية، سلة طلبات، متابعة فورية، ولوحة الإدارة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

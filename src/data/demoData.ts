@@ -25,7 +25,7 @@ export const DEFAULT_SETTINGS: CafeSettings = {
   allowManualTableSelection: false,
   serviceFeePercent: 0,
   acceptingOrders: true,
-  appUrl: 'https://engfaress.vercel.app',
+  appUrl: 'https://faress-cafe12.vercel.app',
 };
 
 export const SEED_CATEGORIES: Category[] = [

@@ -266,7 +266,7 @@ export function CafeProvider({ children }: { children: React.ReactNode }) {
     ) {
       return effectiveSettings.appUrl.trim().replace(/\/+$/, '');
     }
-    return 'https://engfaress.vercel.app';
+    return typeof window !== 'undefined' ? window.location.origin : 'https://faress-cafe12.vercel.app';
   }, [effectiveSettings.appUrl]);
 
   // Cart (persisted in localStorage for refresh durability)

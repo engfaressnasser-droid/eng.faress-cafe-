@@ -259,6 +259,9 @@ export function CafeProvider({ children }: { children: React.ReactNode }) {
   const effectiveSettings = demoMode ? demoState.settings : settings;
 
   const qrBaseUrl = useMemo(() => {
+    if (typeof window !== 'undefined' && window.location.origin) {
+      return window.location.origin.replace(/\/+$/, '');
+    }
     if (
       effectiveSettings.appUrl &&
       typeof effectiveSettings.appUrl === 'string' &&
@@ -266,7 +269,7 @@ export function CafeProvider({ children }: { children: React.ReactNode }) {
     ) {
       return effectiveSettings.appUrl.trim().replace(/\/+$/, '');
     }
-    return typeof window !== 'undefined' ? window.location.origin : 'https://faress-cafe12.vercel.app';
+    return 'https://faress-cafe12.vercel.app';
   }, [effectiveSettings.appUrl]);
 
   // Cart (persisted in localStorage for refresh durability)
